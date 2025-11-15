@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<!-- saved from url=(0071)file:///Users/abristephens/Downloads/fine-sponsorship-mockup%20(1).html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support FINE - Sponsorship Opportunities</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./Support FINE - Sponsorship Opportunities_files/css2" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #58432E;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #8BA000 0%, #C2C929 100%);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+            opacity: 0.95;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .intro-section {
+            background: #f8f9fa;
+            padding: 3rem 2rem;
+            margin: 2rem 0;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .intro-section h2 {
+            color: #8BA000;
+            margin-bottom: 1rem;
+            font-size: 2rem;
+        }
+
+        .intro-section p {
+            max-width: 800px;
+            margin: 0 auto 1.5rem;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .tiers-section {
+            margin: 4rem 0;
+        }
+
+        .tiers-section h2 {
+            text-align: center;
+            color: #8BA000;
+            margin-bottom: 3rem;
+            font-size: 2rem;
+        }
+
+        .tiers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .tier-card {
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            padding: 2rem;
+            background: white;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+        }
+
+        .tier-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .tier-card.featured {
+            border-color: #C2C929;
+            border-width: 3px;
+        }
+
+        .tier-badge {
+            position: absolute;
+            top: -15px;
+            right: 20px;
+            background: #C2C929;
+            color: #58432E;
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+
+        .tier-name {
+            color: #8BA000;
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+        }
+
+        .tier-amount {
+            font-size: 2rem;
+            color: #8BA000;
+            margin-bottom: 1.5rem;
+            font-weight: bold;
+        }
+
+        .tier-benefits {
+            list-style: none;
+            margin-top: 1.5rem;
+        }
+
+        .tier-benefits li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+            font-size: 0.95rem;
+        }
+
+        .tier-benefits li:before {
+            content: "✓";
+            color: #8BA000;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #8BA000;
+            color: white;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            margin: 2rem auto;
+            transition: background 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background: #C2C929;
+        }
+
+        .button-container {
+            text-align: center;
+            margin: 2rem 0;
+        }
+
+        .sponsors-showcase {
+            background: #f8f9fa;
+            padding: 3rem 2rem;
+            margin: 4rem 0;
+            border-radius: 8px;
+        }
+
+        .sponsors-showcase h2 {
+            text-align: center;
+            color: #8BA000;
+            margin-bottom: 1rem;
+            font-size: 2rem;
+        }
+
+        .sponsors-showcase p.subtitle {
+            text-align: center;
+            margin-bottom: 3rem;
+            font-size: 1.1rem;
+            color: #58432E;
+        }
+
+        .sponsor-tier-group {
+            margin-bottom: 3rem;
+        }
+
+        .sponsor-tier-title {
+            color: #8BA000;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .sponsor-logos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            align-items: center;
+            justify-items: center;
+        }
+
+        .sponsor-logo {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            width: 100%;
+            max-width: 250px;
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #e0e0e0;
+            transition: box-shadow 0.3s ease;
+        }
+
+        .sponsor-logo:hover {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .sponsor-logo-placeholder {
+            color: #999;
+            text-align: center;
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+
+        .custom-package {
+            background: linear-gradient(135deg, #8BA000 0%, #C2C929 100%);
+            color: white;
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            margin: 4rem 0;
+            text-align: center;
+        }
+
+        .custom-package h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .custom-package p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .custom-package .cta-button {
+            background: white;
+            color: #8BA000;
+        }
+
+        .custom-package .cta-button:hover {
+            background: #f0f0f0;
+        }
+
+        .impact-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .stat-box {
+            text-align: center;
+            padding: 1.5rem;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            color: #8BA000;
+            font-weight: bold;
+            display: block;
+        }
+
+        .stat-label {
+            color: #58432E;
+            margin-top: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .tiers-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Support FINE</h1>
+        <p>Partner with us to build a just, equitable, and regenerative food system in New England</p>
+    </div>
+
+    <div class="container">
+        <div class="intro-section">
+            <h2>Why Sponsor FINE?</h2>
+            <p>
+                Farm to Institution New England (FINE) serves a dynamic network of communities, organizations, 
+                and institutions working together to transform our regional food system. Your sponsorship enables 
+                us to connect farmers, fishers, food service professionals, and policy makers to create meaningful 
+                change across all six New England states.
+            </p>
+            <div class="impact-stats">
+                <div class="stat-box">
+                    <span class="stat-number">600+</span>
+                    <div class="stat-label">Network Members</div>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">6</span>
+                    <div class="stat-label">New England States</div>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">300+</span>
+                    <div class="stat-label">Resources &amp; Tools</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tiers-section">
+            <h2>Sponsorship Opportunities</h2>
+            
+            <div class="tiers-grid">
+                <div class="tier-card">
+                    <div class="tier-name">Seedling</div>
+                    <div class="tier-amount">$1,000</div>
+                    <ul class="tier-benefits">
+                        <li>Logo on FINE website</li>
+                        <li>Recognition in FINE newsletter</li>
+                        <li>Social media acknowledgment</li>
+                        <li>Access to network resources</li>
+                    </ul>
+                </div>
+
+                <div class="tier-card featured">
+                    <div class="tier-badge">POPULAR</div>
+                    <div class="tier-name">Cultivator</div>
+                    <div class="tier-amount">$2,500</div>
+                    <ul class="tier-benefits">
+                        <li>All Seedling benefits</li>
+                        <li>Logo featured at F2i Summit</li>
+                        <li>Exhibit table at annual events</li>
+                        <li>Quarterly impact reports</li>
+                        <li>Priority event registration</li>
+                    </ul>
+                </div>
+
+                <div class="tier-card">
+                    <div class="tier-name">Harvester</div>
+                    <div class="tier-amount">$5,000</div>
+                    <ul class="tier-benefits">
+                        <li>All Cultivator benefits</li>
+                        <li>Premier logo placement on website</li>
+                        <li>Sponsor recognition in all webinars</li>
+                        <li>Speaking opportunity at events</li>
+                        <li>Custom impact reporting</li>
+                        <li>Network Advisory Council updates</li>
+                    </ul>
+                </div>
+
+                <div class="tier-card">
+                    <div class="tier-name">Cornerstone</div>
+                    <div class="tier-amount">$10,000+</div>
+                    <ul class="tier-benefits">
+                        <li>All Harvester benefits</li>
+                        <li>Exclusive partner designation</li>
+                        <li>Dedicated sponsor page on website</li>
+                        <li>Co-branded programming opportunities</li>
+                        <li>Direct engagement with leadership</li>
+                        <li>Custom partnership package</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="button-container">
+                <a href="file:///cdn-cgi/l/email-protection#a5d5c0d1c0d7e5c3c4d7c8d1cacccbd6d1ccd1d0d1cccacb8bcad7c2" class="cta-button">Become a Sponsor</a>
+            </div>
+        </div>
+
+        <div class="custom-package">
+            <h3>Looking for Something Different?</h3>
+            <p>
+                We're happy to create a custom sponsorship package that aligns with your organization's 
+                goals and values. Let's work together to support New England's food system.
+            </p>
+            <a href="file:///cdn-cgi/l/email-protection#1b6b7e6f7e695b7d7a69766f747275686f726f6e6f7274753574697c" class="cta-button">Contact Us for Custom Packages</a>
+        </div>
+
+        <div class="sponsors-showcase">
+            <h2>Thank You to Our Sponsors</h2>
+            <p class="subtitle">
+                We're grateful to these leaders who support a just, resilient, and sustainable food system
+            </p>
+
+            <div class="sponsor-tier-group">
+                <div class="sponsor-tier-title">Cornerstone Partners</div>
+                <div class="sponsor-logos">
+                    <div class="sponsor-logo">
+                        <div class="sponsor-logo-placeholder">Sponsor Logo</div>
+                    </div>
+                    <div class="sponsor-logo">
+                        <div class="sponsor-logo-placeholder">Sponsor Logo</div>
+                    </div>
+                    <div class="sponsor-logo">
+                        <div class="sponsor-logo-placeholder">Sponsor Logo</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sponsor-tier-group">
+                <div class="sponsor-tier-title">Harvesters</div>
+                <div class="sponsor-logos">
+                    <div class="sponsor-logo">
+                        <div class="sponsor-logo-placeholder">Sponsor Logo</div>
+                    </div>
+                    <div class="sponsor-logo">
+                        <div class="sponsor-logo-placeholder">Sponsor Logo</div>
+                    </div>
+                    <div class="sponsor-logo">
+                        <div class="sponsor-logo-placeholder">Sponsor Logo</div>
+                    </div>
+                    <div class="sponsor-logo">
+                        <div class="sponsor-logo-placeholder">Sponsor Logo</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sponsor-tier-group">
+                <div class="sponsor-tier-title">Cultivators</div>
+                <div class="sponsor-logos">
+                    <div class="sponsor-logo">
+                        <div class="sponsor-logo-placeholder">Sponsor Logo</div>
+                    </div>
+                    <div class="sponsor-logo">
+                        <div class="sponsor-logo-placeholder">Sponsor Logo</div>
+                    </div>
+                    <div class="sponsor-logo">
+                        <div class="sponsor-logo-placeholder">Sponsor Logo</div>
+                    </div>
+                    <div class="sponsor-logo">
+                        <div class="sponsor-logo-placeholder">Sponsor Logo</div>
+                    </div>
+                    <div class="sponsor-logo">
+                        <div class="sponsor-logo-placeholder">Sponsor Logo</div>
+                    </div>
+                    <div class="sponsor-logo">
+                        <div class="sponsor-logo-placeholder">Sponsor Logo</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sponsor-tier-group">
+                <div class="sponsor-tier-title">Seedlings</div>
+                <div class="sponsor-logos">
+                    <div class="sponsor-logo">
+                        <div class="sponsor-logo-placeholder">Sponsor Logo</div>
+                    </div>
+                    <div class="sponsor-logo">
+                        <div class="sponsor-logo-placeholder">Sponsor Logo</div>
+                    </div>
+                    <div class="sponsor-logo">
+                        <div class="sponsor-logo-placeholder">Sponsor Logo</div>
+                    </div>
+                    <div class="sponsor-logo">
+                        <div class="sponsor-logo-placeholder">Sponsor Logo</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div style="background: #8BA000; color: white; padding: 2rem; text-align: center; margin-top: 4rem;">
+        <p style="margin-bottom: 0.5rem;">Farm to Institution New England</p>
+        <p style="opacity: 0.8; font-size: 0.9rem;">Fiscally sponsored by Third Sector New England, Inc.</p>
+        <p style="opacity: 0.8; font-size: 0.9rem; margin-top: 1rem;">
+            For sponsorship inquiries: </p></div></body></html>
